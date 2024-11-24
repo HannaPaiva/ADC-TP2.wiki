@@ -14,8 +14,7 @@ git clone (https://github.com/HannaPaiva/ADC-TP2.git)
 #### Estrutura de Ramos
 O repositório segue uma estrutura de ramificação padrão com:
 - **main**: A branch principal, onde o código em produção deve estar.
-- **dev**: A branch de desenvolvimento para a implementação de novas funcionalidades.
-- **feature/*:** Para cada nova funcionalidade que está sendo desenvolvida, cria-se uma branch `feature` correspondente (exemplo: `feature/gerenciamento-livros`).
+- **feature/*:** Para cada nova funcionalidade que está sendo desenvolvida, cria-se uma branch `feature` correspondente (exemplo: `feature/livros`).
 
 #### Política de Commit
 - Sempre faça commits pequenos e frequentes.
@@ -24,10 +23,10 @@ O repositório segue uma estrutura de ramificação padrão com:
   - "Corrigido bug ao listar empréstimos."
   
 #### Fluxo de Desenvolvimento
-1. Crie uma branch `feature` a partir da branch `dev` para desenvolver uma nova funcionalidade.
+1. Crie uma branch `feature` a partir da branch para desenvolver uma nova funcionalidade.
 2. Faça commits frequentes e envie para o repositório remoto com `git push`.
-3. Abra um Pull Request (PR) quando a funcionalidade estiver pronta para ser revisada e integrada na `dev`.
-4. Após aprovação, o PR será mesclado à branch `dev`.
+3. Abra um Pull Request (PR) quando a funcionalidade estiver pronta para ser revisada e integrada na `main`.
+4. Após aprovação, o PR será mesclado à branch `main`.
 
 ### 3. Estrutura de Pastas
 

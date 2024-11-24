@@ -8,7 +8,7 @@ Este projeto é um sistema de gerenciamento de biblioteca. Ele permite o gerenci
 #### Clonando o Repositório
 Para começar a trabalhar no projeto, clone o repositório utilizando o seguinte comando:
 ```bash
-git clone <URL_do_repositório>
+git clone [<URL_do_repositório>](https://github.com/HannaPaiva/ADC-TP2.git)
 ```
 
 #### Estrutura de Ramos

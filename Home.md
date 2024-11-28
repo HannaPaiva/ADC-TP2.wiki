@@ -92,6 +92,7 @@ O sistema utiliza **SQLite** como banco de dados, com a seguinte estrutura:
 O menu de gerenciamento de livros permite que o usuário:
 - **Adicionar um livro**
 - **Listar livros cadastrados**
+- **Pesquisar um certo livro através do seu ISBN**
 - **Atualizar as informações de um livro**
 - **Deletar um livro**
 

@@ -41,8 +41,12 @@ O projeto é estruturado da seguinte forma:
 ├── menu_funcionarios.py  # Menu para gerenciar funcionários.
 ├── menu_leitor.py        # Menu para gerenciar leitores.
 ├── menu_livro.py         # Menu para gerenciar livros.
-├── base_de_dados         # Ficheiro da Base de Dados.
 ├── Issues.txt            # Ficheiro com as issues por resolver.
+├── database/             # Contém os ficheiros de database
+│   ├── base_de_dados     # Ficheiro da base de dados SQlite
+├── FilterData/           # Package usada para filtrar os dados das queries
+│   ├── FilterInput.py    # Verificação de erros de input 
+│   ├── FilterOutput.py   # Transformação de dados para serem apresentados
 ├── Controller/           # Contém os controladores de negócios, onde a lógica de CRUD é implementada.
 │   ├── emprestimos.py    
 │   ├── funcionarios.py   
@@ -114,7 +118,7 @@ Inclui as funções para:
 #### Gerenciamento de Empréstimos
 Gerencia os empréstimos com as opções:
 - **Adicionar um novo empréstimo**
-- **Listar empréstimos ativos**
+- **Listar empréstimos**
 - **Atualizar empréstimos**
 - **Deletar um empréstimo**
 
@@ -150,7 +154,7 @@ id_emprestimo | livro_isbn | numero_leitor | id_funcionario | data_emprestimo | 
 
 ### 8. Parâmetros Importantes do Projeto
 - **Conexão com o banco de dados**: Todos os módulos dependem de uma conexão com o banco de dados, estabelecida e finalizada pelas funções `criar_conexao()` e `fechar_conexao()` no arquivo `db_connector.py`.
-- **Formatos de Data**: A data de empréstimo e devolução segue o formato `YYYY-MM-DD`.
+- **Formatos de Data**: A data de empréstimo e devolução segue o formato `DD-MM-YYYY`.
 - **Entrada de Dados**: Certifique-se de que os dados fornecidos pelos usuários estejam no formato correto para evitar erros.
 
 

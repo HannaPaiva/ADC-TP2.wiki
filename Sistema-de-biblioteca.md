@@ -58,16 +58,16 @@ O projeto é estruturado da seguinte forma:
 │   ├── FilterInput.py    # Verificação de erros de input 
 │   ├── FilterOutput.py   # Transformação de dados para serem apresentados
 ├── Model/                # Onde a lógica de CRUD é chamada na base de dados
-│   ├── emprestimos.py    
-│   ├── funcionarios.py   
-│   ├── leitor.py        
-│   ├── livros.py
+│   ├── emprestimos.py    # Operações referentes a CRUD (na BD) relacionadas aos empréstimos 
+│   ├── funcionarios.py   # Operações referentes a CRUD (na BD) relacionadas aos funcionários
+│   ├── leitor.py         # Operações referentes a CRUD (na BD) relacionadas aos leitores
+│   ├── livros.py         # Operações referentes a CRUD (na BD) relacionadas aos livros
 ├── Controller/    
 │    ├── menu_emprestimos.py   # Menu para gerenciar empréstimos.
 │    ├── menu_funcionarios.py  # Menu para gerenciar funcionários.
 │    ├── menu_leitor.py        # Menu para gerenciar leitores.
 │    ├── menu_livro.py         # Menu para gerenciar livros.     
-└── README.md             # Arquivo com instruções gerais sobre o projeto.
+└── README.md                  # Arquivo com instruções gerais sobre o projeto.
 ```
 
 ### 4. Estruturas de Dados Usadas

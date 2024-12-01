@@ -4,25 +4,39 @@
 ### 1. Visão Geral do Projeto
 Este projeto é um sistema de gerenciamento de biblioteca. Ele permite o gerenciamento de livros, leitores, empréstimos e funcionários. O sistema realiza operações de CRUD (Criar, Ler, Atualizar, Deletar) para cada entidade e oferece um menu interativo para a interação do usuário.
 
-### 2. Repositório
+### 2. Repositório e como correr o programa
 #### Clonando o Repositório
 Para começar a trabalhar no projeto, clone o repositório utilizando o seguinte comando:
 ```bash
 git clone (https://github.com/HannaPaiva/ADC-TP2.git)
 ```
 
-#### Estrutura de Ramos
+#### Instale o Tabulate e o sqlite3
+```bash
+pip install tabulate 
+pip install sqlite3
+```
+
+#### Correr o programa
+```bash
+python src/app.py
+```
+ou selecionar o ficheiro app.py e correr com o botão executor do visual studio code:
+![image](https://github.com/user-attachments/assets/bb992e32-6cd1-4a7c-a8d9-81b232bcfb99)
+
+
+### Estrutura de Ramos
 O repositório segue uma estrutura de ramificação padrão com:
 - **main**: A branch principal, onde o código em produção deve estar.
 - **feature/*:** Para cada nova funcionalidade que está sendo desenvolvida, cria-se uma branch `feature` correspondente (exemplo: `feature/livros`).
 
-#### Política de Commit
+### Política de Commit
 - Sempre faça commits pequenos e frequentes.
 - A mensagem de commit deve ser clara e descritiva, por exemplo:
   - "Adicionado menu de gerenciamento de livros."
   - "Corrigido bug ao listar empréstimos."
   
-#### Fluxo de Desenvolvimento
+### Fluxo de Desenvolvimento
 1. Crie uma branch `feature` a partir da branch para desenvolver uma nova funcionalidade.
 2. Faça commits frequentes e envie para o repositório remoto com `git push`.
 3. Abra um Pull Request (PR) quando a funcionalidade estiver pronta para ser revisada e integrada na `main`.
@@ -37,21 +51,22 @@ O projeto é estruturado da seguinte forma:
 │
 ├── app.py                # Arquivo principal que executa o menu do sistema.
 ├── db_connector.py       # Funções de conexão e desconexão com a base de dados.
-├── menu_emprestimos.py   # Menu para gerenciar empréstimos.
-├── menu_funcionarios.py  # Menu para gerenciar funcionários.
-├── menu_leitor.py        # Menu para gerenciar leitores.
-├── menu_livro.py         # Menu para gerenciar livros.
 ├── Issues.txt            # Ficheiro com as issues por resolver.
 ├── database/             # Contém os ficheiros de database
 │   ├── base_de_dados     # Ficheiro da base de dados SQlite
 ├── FilterData/           # Package usada para filtrar os dados das queries
 │   ├── FilterInput.py    # Verificação de erros de input 
 │   ├── FilterOutput.py   # Transformação de dados para serem apresentados
-├── Controller/           # Contém os controladores de negócios, onde a lógica de CRUD é implementada.
+├── Model/                # Onde a lógica de CRUD é chamada na base de dados
 │   ├── emprestimos.py    
 │   ├── funcionarios.py   
 │   ├── leitor.py        
-│   ├── livros.py        
+│   ├── livros.py
+├── Controller/    
+│    ├── menu_emprestimos.py   # Menu para gerenciar empréstimos.
+│    ├── menu_funcionarios.py  # Menu para gerenciar funcionários.
+│    ├── menu_leitor.py        # Menu para gerenciar leitores.
+│    ├── menu_livro.py         # Menu para gerenciar livros.     
 └── README.md             # Arquivo com instruções gerais sobre o projeto.
 ```
 
@@ -166,7 +181,12 @@ id_emprestimo | livro_isbn | numero_leitor | id_funcionario | data_emprestimo | 
   - `git push origin <branch_name>`: Enviar mudanças para o repositório remoto.
 
 #### Gerador de Documentação
-Se você precisar gerar a documentação automaticamente, utilize ferramentas como **Sphinx** ou **MkDocs**.
+Para documentação, utilize a sintaxe **Sphinx**, podendo seguir um padrão como os códigos seguintes:
+![image](https://github.com/user-attachments/assets/77fd1e4c-3a94-4418-9073-e6e8921eb1e7)
+![image](https://github.com/user-attachments/assets/e55ecb93-f876-4a99-938c-e2564af6d9a3)
 
-### 11. Considerações Finais
-Este sistema de biblioteca pode ser expandido com funcionalidades adicionais, como o gerenciamento de multas para leitores que não devolvem livros dentro do prazo ou a integração com uma interface gráfica (GUI). Certifique-se de testar as funcionalidades antes de fazer o merge de novas mudanças.
+Através da documentação dada, será gerado um website de documentação automática pelo gestor do repositório.
+
+### 11. Considerações Finais e trabalho futuro
+Este sistema de biblioteca pode ser expandido com funcionalidades adicionais, como o gerenciamento de multas para leitores que não devolvem livros dentro do prazo ou a integração com uma interface gráfica (GUI). REMINDER: Certifique-se de testar as funcionalidades antes de fazer o merge de novas mudanças.
+No futuro é pretendido também a adição de novas funcionalidades referentes a empréstimo e stock dos livros da biblioteca.

@@ -22,7 +22,7 @@ pip install sqlite3
 python src/app.py
 ```
 ou selecionar o ficheiro app.py e correr com o botão executor do visual studio code:
-![image](https://github.com/user-attachments/assets/bb992e32-6cd1-4a7c-a8d9-81b232bcfb99)
+![image](https://github.com/user-attachments/assets/f4b7acc4-eaf3-427a-ad20-028547b0e34a)
 
 
 ### Estrutura de Ramos
